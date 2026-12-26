@@ -183,6 +183,7 @@ export const COMPLIMENT_GROUPS: ComplimentGroup[] = [
   {
     heading: 'Warm Regards',
     names: [
+      'Pushpa Omprakash Agarwal',
       'Ranjana Hemant Agarwal',
       'Nidhi Rahul Agarwal',
       'Babita Sushil Ji Saraogi',
